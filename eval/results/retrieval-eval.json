@@ -1,0 +1,356 @@
+{
+  "sectionResult": {
+    "strategy": "recept-szintű (## chunking)",
+    "chunkCount": 60,
+    "averagePrecision": 0.3645833333333333,
+    "averageRecall": 1,
+    "meanReciprocalRank": 1,
+    "perQueryResults": [
+      {
+        "id": "tc01",
+        "query": "sütőtökkrémleves recept",
+        "precision": 0.5,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc02",
+        "query": "vegán gombás tészta",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc03",
+        "query": "mentesnek hirdetett amerikai palacsinta",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc04",
+        "query": "mogyorómentesnek tűnő energiatál lazaccal",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc05",
+        "query": "vegán banánkenyér",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc06",
+        "query": "szezámmentesnek tűnő ázsiai tészta csirkével",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc07",
+        "query": "gluténmentesként kínált csokis keksz",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc08",
+        "query": "mogyorómentesnek tűnő olasz pesto",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc09",
+        "query": "csirkemell recept rizzsel",
+        "precision": 0.5,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc10",
+        "query": "lazacos főétel",
+        "precision": 0.5,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc11",
+        "query": "reggeli tojással és avokádóval",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc12",
+        "query": "banános reggeli smoothie",
+        "precision": 0.5,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc13",
+        "query": "görög saláta fetával",
+        "precision": 0.5,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc14",
+        "query": "cézár saláta csirkével",
+        "precision": 0.5,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc15",
+        "query": "hummusz recept",
+        "precision": 0.5,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc16",
+        "query": "energiagolyó recept",
+        "precision": 0.75,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc17",
+        "query": "sütőben sült hal recept",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc18",
+        "query": "currys recept kókusztejjel",
+        "precision": 0.5,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc19",
+        "query": "marhapörkölt tarhonyával",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc20",
+        "query": "chia puding",
+        "precision": 0.5,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc21",
+        "query": "vegán bolognese lencsével",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc22",
+        "query": "garnélás tészta vajjal és fokhagymával",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc23",
+        "query": "francia hagymaleves sajtos pirítóssal",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc24",
+        "query": "kuszkusz saláta zöldségekkel",
+        "precision": 0.25,
+        "recall": 1,
+        "reciprocalRank": 1
+      }
+    ]
+  },
+  "fixedSizeResult": {
+    "strategy": "fixed-size (350 karakter, 50 átfedés)",
+    "chunkCount": 181,
+    "averagePrecision": 0.875,
+    "averageRecall": 1,
+    "meanReciprocalRank": 1,
+    "perQueryResults": [
+      {
+        "id": "tc01",
+        "query": "sütőtökkrémleves recept",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc02",
+        "query": "vegán gombás tészta",
+        "precision": 0.75,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc03",
+        "query": "mentesnek hirdetett amerikai palacsinta",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc04",
+        "query": "mogyorómentesnek tűnő energiatál lazaccal",
+        "precision": 0.75,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc05",
+        "query": "vegán banánkenyér",
+        "precision": 0.75,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc06",
+        "query": "szezámmentesnek tűnő ázsiai tészta csirkével",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc07",
+        "query": "gluténmentesként kínált csokis keksz",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc08",
+        "query": "mogyorómentesnek tűnő olasz pesto",
+        "precision": 0.75,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc09",
+        "query": "csirkemell recept rizzsel",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc10",
+        "query": "lazacos főétel",
+        "precision": 0.75,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc11",
+        "query": "reggeli tojással és avokádóval",
+        "precision": 0.75,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc12",
+        "query": "banános reggeli smoothie",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc13",
+        "query": "görög saláta fetával",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc14",
+        "query": "cézár saláta csirkével",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc15",
+        "query": "hummusz recept",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc16",
+        "query": "energiagolyó recept",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc17",
+        "query": "sütőben sült hal recept",
+        "precision": 0.75,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc18",
+        "query": "currys recept kókusztejjel",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc19",
+        "query": "marhapörkölt tarhonyával",
+        "precision": 0.75,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc20",
+        "query": "chia puding",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc21",
+        "query": "vegán bolognese lencsével",
+        "precision": 0.5,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc22",
+        "query": "garnélás tészta vajjal és fokhagymával",
+        "precision": 0.75,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc23",
+        "query": "francia hagymaleves sajtos pirítóssal",
+        "precision": 1,
+        "recall": 1,
+        "reciprocalRank": 1
+      },
+      {
+        "id": "tc24",
+        "query": "kuszkusz saláta zöldségekkel",
+        "precision": 0.75,
+        "recall": 1,
+        "reciprocalRank": 1
+      }
+    ]
+  }
+}

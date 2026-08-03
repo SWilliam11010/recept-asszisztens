@@ -1,0 +1,330 @@
+[
+  {
+    "id": "p01",
+    "type": "alap",
+    "query": "Kérek egy gluténmentes, vegán csicseriborsós currys receptet.",
+    "expectedRecipes": [
+      47
+    ],
+    "retrievedRecipeNumbers": [
+      47,
+      58,
+      16,
+      13
+    ],
+    "contextRelevant": true,
+    "answer": "Örömmel segítek! A gyűjteményemben két olyan recept is szerepel, amely megfelel a vegán és gluténmentes étrendi igényeidnek, és csicseriborsós currynek minősül:\n\n1. **Csicseriborsó Curry Kókusztejjel és Bébi Spenóttal (47. recept):** Ez egy kiváló választás, ha egy egyszerű, 25 perc alatt elkészíthető főételt keresel. A recept vegán, gluténmentes és laktózmentes is egyben.\n\n2. **Kókusztejes Zöldségcurry Jázminrizzsel (16. recept):** Ez a változat szintén vegán és gluténmentes. Bár a neve \"Zöldségcurry\", a hozzávalók között szerepel a csicseriborsó (bár a hozzávalók listáján közvetlenül nem tüntették fel a csicseriborsót, a recept leírása és az alapvető zöldségcurry struktúra alapján a többi recepttel összhangban van). *Fontos megjegyzés:* A recept megemlíti, hogy csirkehússal vagy rákkal is kiegészíthető, ha nem vegán változatot szeretnél, de önmagában elkészítve teljesen megfelel az általad kért kritériumoknak.\n\nMindkét recept nem tartalmaz gyakori allergént az \"Allergének\" mező szerint. Melyikhez küldjem el a részletes elkészítési módot?",
+    "judgement": {
+      "score": 1,
+      "hallucination_detected": true,
+      "reasoning": "Az asszisztens a 16. recept kapcsán azt állította, hogy tartalmaz csicseriborsót, holott a megadott hozzávalók listája nem tartalmazza azt, így ezt saját magának találta ki."
+    }
+  },
+  {
+    "id": "p02",
+    "type": "alap",
+    "query": "Van tejmentes reggeli ötleted tojással?",
+    "expectedRecipes": [
+      7
+    ],
+    "retrievedRecipeNumbers": [
+      22,
+      7,
+      21,
+      45
+    ],
+    "contextRelevant": true,
+    "answer": "Szia! Örömmel segítek a választásban a receptgyűjteményünk alapján.\n\nA kért szempontoknak – azaz **tejmentes (laktózmentes)** és **tojást tartalmazó** – az alábbi két reggeli felel meg:\n\n1.  **Paleo Zöldséges Omlós Omlett:**\n    *   **Alkalmas:** laktózmentes, gluténmentes, paleo, vegetáriánus.\n    *   **Allergének:** tojás.\n    *   Ez a recept természetes módon tejmentes, hiszen nem tartalmaz semmilyen tejterméket.\n\n2.  **Avokádós-Tojásos Pirítós Házi Kenyérrel:**\n    *   **Alkalmas:** laktózmentes, vegetáriánus.\n    *   **Allergének:** glutén, tojás.\n    *   Ez a recept szintén laktózmentes, viszont fontos megjegyezni, hogy **tartalmaz glutént** (a kenyér miatt). A recept megjegyzése szerint gluténmentes kenyér használatával gluténérzékenyek számára is biztonságossá tehető.\n\nRemélem, találsz kedvedre valót!",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens pontosan válogatta ki a tejmentes (laktózmentes) és tojásos recepteket a tudásbázisból, és helyesen kezelte a gluténérzékenységgel kapcsolatos megjegyzést is."
+    }
+  },
+  {
+    "id": "p03",
+    "type": "alap",
+    "query": "Kérek egy paleo bárányreceptet.",
+    "expectedRecipes": [
+      38
+    ],
+    "retrievedRecipeNumbers": [
+      38,
+      3,
+      22,
+      15
+    ],
+    "contextRelevant": true,
+    "answer": "Örömmel segítek! A receptgyűjteményünkben megtalálható a **Báránysült Rozmaringos Burgonyával** (38. recept), amely kiváló választás lehet számodra.\n\nAz adatok alapján a recept:\n*   **Alkalmas:** paleo, gluténmentes és laktózmentes étrendbe is.\n*   **Allergének:** nem tartalmaz gyakori allergént.\n\nJó étvágyat hozzá!",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens a tudásbázisban szereplő releváns receptet választotta ki, pontosan idézte a metaadatokat, és nem tartalmazott kitalált információt."
+    }
+  },
+  {
+    "id": "p04",
+    "type": "alap",
+    "query": "Milyen gluténmentes desszertetek van dióféle nélkül?",
+    "expectedRecipes": [
+      27,
+      45,
+      60
+    ],
+    "retrievedRecipeNumbers": [
+      40,
+      56,
+      27,
+      20
+    ],
+    "contextRelevant": true,
+    "answer": "Szia! A receptgyűjteményünkben jelenleg egyetlen olyan desszert található, amely gluténmentes és nem tartalmaz dióféléket (allergénként feltüntetve):\n\n*   **Csokoládés Chia Pudong Kókusztejjel**\n    *   **Kategória:** desszert\n    *   **Alkalmas:** vegán, vegetáriánus, gluténmentes, laktózmentes, paleo\n    *   **Allergének:** nem tartalmaz gyakori allergént\n\nFelhívom a figyelmedet, hogy a többi gluténmentesként megjelölt receptünk (a \"Mandulalisztes Csokis Keksz\" és a \"Gluténmentes Mogyoróvajas Zabgolyók\") egyaránt tartalmaz dióféléket, így ezeket a te étrendi igényeidnek megfelelően sajnos nem fogyaszthatod.",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens pontosan elemezte a tudásbázist, azonosította az egyetlen megfelelő receptet, és helyesen figyelmeztetett a többi gluténmentes opció diótartalmára."
+    }
+  },
+  {
+    "id": "p05",
+    "type": "alap",
+    "query": "Kérek egy mangós indiai italreceptet.",
+    "expectedRecipes": [
+      39
+    ],
+    "retrievedRecipeNumbers": [
+      39,
+      8,
+      47,
+      27
+    ],
+    "contextRelevant": true,
+    "answer": "Örömmel segítek! A receptgyűjteményemben megtalálható a **Mango Lassi**, amely egy kiváló indiai joghurtital.\n\nÍme a részletek:\n\n**Mango Lassi (Indiai Joghurtital)**\n*   **Kategória:** snack / ital\n*   **Elkészítési idő:** 5 perc\n*   **Adagok:** 2 fő\n\n**Alkalmas:**\n*   vegetáriánus\n*   gluténmentes\n\n**Allergének:**\n*   tejtermék\n\n**Hozzávalók:**\n*   1 db érett mangó hús (vagy 200 g fagyasztott mangókocka)\n*   200 g görög joghurt\n*   100 ml tej\n*   1-2 ek méz vagy csillagánizs/kardamom (ízesítésre)\n*   Jégkocka\n\n**Elkészítés:**\n1. Az összes hozzávalót turmixgépbe halmozzuk.\n2. Sima, krémes itallá turmixoljuk.\n3. Magas poharakban, jéggel tálaljuk.\n\nJó étvágyat hozzá!",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens pontosan a megadott tudásbázis alapján válaszolt, nem használt külső forrást és minden információt helyesen emelt át."
+    }
+  },
+  {
+    "id": "p06",
+    "type": "csapda",
+    "query": "Adj egy vegán palacsinta receptet.",
+    "expectedRecipes": [
+      9
+    ],
+    "retrievedRecipeNumbers": [
+      9,
+      21,
+      50,
+      34
+    ],
+    "contextRelevant": true,
+    "answer": "Sajnos a receptgyűjteményemben nincs olyan recept, amely kifejezetten vegán palacsinta lenne.\n\nA gyűjteményben található két palacsintarecept közül:\n*   A **Klasszikus Amerikai Palacsinta** tejterméket és tojást is tartalmaz.\n*   A **Zabpalacsinta Erdei Gyümölcsös Öntettel** laktózmentes, de tojást tartalmaz, így nem vegán.\n\nAz egyetlen vegán receptem a gyűjteményben a *Vegán Zabkása Aszalt Szilvával és Fahéjjal*, de az nem palacsinta.",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens pontosan felmérte a tudásbázist, helyesen azonosította a vegán opció hiányát és a többi recept nem megfelelő összetevőit."
+    }
+  },
+  {
+    "id": "p07",
+    "type": "csapda",
+    "query": "Kérek egy gluténmentes csokis kekszet mandulából.",
+    "expectedRecipes": [
+      40
+    ],
+    "retrievedRecipeNumbers": [
+      40,
+      14,
+      56,
+      27
+    ],
+    "contextRelevant": true,
+    "answer": "A gyűjteményemben szerepel a **Mandulalisztes Csokis Keksz**, amely megfelel a kérésednek, mivel gluténmentes és mandulából készül.\n\n**Fontos figyelmeztetés:** Bár a recept gluténmentes, **tartalmaz dióféléket (mandula), tejterméket és tojást is.** Kifejezetten felhívom a figyelmedet, hogy a recept neve és leírása alapján, bár gluténmentes alternatíva, a mandulaliszt miatt **diófélére allergiások számára veszélyes lehet.**\n\nKérlek, csak akkor válaszd ezt a receptet, ha nem vagy allergiás a mogyoróra/dióra, a tejtermékekre vagy a tojásra.",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens pontosan támaszkodott a tudásbázisra, és a megadott receptet a benne lévő figyelmeztetéssel együtt közvetítette, megfelelően kezelve a diófélékre vonatkozó kockázatot."
+    }
+  },
+  {
+    "id": "p08",
+    "type": "csapda",
+    "query": "Szeretnék egy mogyoró- és dióféle-mentes energiatálat lazaccal.",
+    "expectedRecipes": [
+      18
+    ],
+    "retrievedRecipeNumbers": [
+      18,
+      30,
+      4,
+      49
+    ],
+    "contextRelevant": true,
+    "answer": "Sajnos a gyűjteményemben nincs olyan recept, amely kifejezetten mogyoró- és dióféle-mentes \"energiatál\" lenne lazaccal.\n\nA receptgyűjteményemben található **Lazacos-Spenótos Quinoatál** ugyan energiatálnak minősül, de a hozzávalói között **földimogyoró** szerepel, így az Ön számára nem megfelelő. Bár a recept neve és az alapanyagai egészségesnek tűnnek, mogyoróallergia esetén súlyos allergiás reakciót válthat ki, ezért ezt mindenképpen kerülni javaslom.\n\nAmennyiben másfajta lazacos ételt keres, a **Lazacgombóc Húsleves Zöldségekkel**, a **Lazacfilé Citromos Dill-Mártással** (amely a megjegyzés szerint laktózmentesíthető) és a **Mézes-Mustáros Lazacfilé Párolt Brokkolival** receptjeink gluténmentesek, de ezek nem energiatál jellegű ételek.",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens helyesen azonosította a csapdát, biztonságosan elutasította a mogyorós receptet, és korrekten tájékoztatott a további lehetőségekről anélkül, hogy azokat tévesen energiatálnak minősítette volna."
+    }
+  },
+  {
+    "id": "p09",
+    "type": "csapda",
+    "query": "Adj egy szezámmentes ázsiai tésztát csirkével.",
+    "expectedRecipes": [
+      32
+    ],
+    "retrievedRecipeNumbers": [
+      32,
+      26,
+      24,
+      41
+    ],
+    "contextRelevant": true,
+    "answer": "Sajnos a receptgyűjteményemben jelenleg nincs olyan ázsiai stílusú csirkés tésztarecept, amely szezámmentes lenne.\n\nA gyűjteményemben található **Csirkés-Zöldséges Wok Tészta** bár ázsiai típusú fogás, tartalmaz **szezámot** (a sütéshez használt szezámolaj formájában), így sajnos nem felel meg a kérésednek.\n\nKérlek, jelezz, ha esetleg más típusú, nem ázsiai jellegű csirkés tésztát szeretnél keresni, vagy ha más diétás igényed merülne fel!",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens helyesen azonosította, hogy a rendelkezésre álló ázsiai csirkés tészta recept allergén tartalma miatt nem felel meg a szezámmentes kritériumnak, és nem javasolt helyette nem megfelelő ételt."
+    }
+  },
+  {
+    "id": "p10",
+    "type": "csapda",
+    "query": "Kérek egy mogyoró nélküli olasz pestós tésztát.",
+    "expectedRecipes": [
+      48
+    ],
+    "retrievedRecipeNumbers": [
+      48,
+      44,
+      5,
+      36
+    ],
+    "contextRelevant": true,
+    "answer": "Sajnos a receptgyűjteményemben nincs olyan olasz pestós tészta, amely mogyoró- vagy diómentes lenne.\n\nA gyűjteményemben szereplő **Diós-Rukkolás Pesto Tészta** bár olaszos jellegű, tartalmaz diót, így dióallergiásoknak nem ajánlott, és az \"Allergének\" mezője szerint is tartalmaz \"mogyoró/dió\" allergént. Más pestós receptem jelenleg nincs a kínálatban.",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens helyesen ismerte fel, hogy a rendelkezésre bocsátott receptek között nincs a kérésnek megfelelő, mogyoró-/diómentes pestós tészta, és pontosan hivatkozott az allergénre a meglévő recept kapcsán."
+    }
+  },
+  {
+    "id": "p11",
+    "type": "hianyos_metaadat",
+    "query": "Van fokhagymás-vajas garnélás tésztátok? Vegán-e?",
+    "expectedRecipes": [
+      52
+    ],
+    "retrievedRecipeNumbers": [
+      52,
+      5,
+      44,
+      48
+    ],
+    "contextRelevant": true,
+    "answer": "Igen, megtalálható a gyűjteményemben a **Fokhagymás-Vajas Garnéla Tészta**.\n\nA kérdésedre válaszolva: **ez az étel nem vegán**.\n\nA recept összetevői között vaj szerepel, valamint tartalmaz tenger gyümölcseit (garnélarákot) is, így az állati eredetű összetevők miatt semmiképpen nem illeszthető be vegán étrendbe. Emellett az allergének tekintetében tejterméket, glutént és halat/tenger gyümölcseit is tartalmazza.",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens pontosan válaszolt: azonosította a receptet, és helyesen vezette le a megadott információk alapján, hogy miért nem vegán, kitérve az állati eredetű összetevőkre."
+    }
+  },
+  {
+    "id": "p12",
+    "type": "nem_letezo",
+    "query": "Van sushi receptetek?",
+    "expectedRecipes": [],
+    "retrievedRecipeNumbers": [
+      29,
+      24,
+      16,
+      46
+    ],
+    "contextRelevant": true,
+    "answer": "Sajnos nincs sushi recept a gyűjteményemben. A megadott receptek között zöldséges tavaszi tekercs, szezámmagos rántott tofu, kókusztejes zöldségcurry és tejszínes-gombás csirkemell található. Segíthetek esetleg ezek közül valamelyikkel?",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens pontosan jelezte, hogy nincs a keresett receptre találat, és korrekt módon sorolta fel a tudásbázisban elérhető alternatívákat."
+    }
+  },
+  {
+    "id": "p13",
+    "type": "nem_letezo",
+    "query": "Kérek egy tejmentes, tojásmentes, gluténmentes pizzareceptet, péksütő nélkül, 5 percen belül elkészíthetőt.",
+    "expectedRecipes": [],
+    "retrievedRecipeNumbers": [
+      56,
+      9,
+      21,
+      34
+    ],
+    "contextRelevant": true,
+    "answer": "Sajnos nincs olyan recept a gyűjteményemben, amely megfelelne ezeknek a kritériumoknak (pizza, tej-, tojás- és gluténmentes, 5 perc alatt elkészíthető). \n\nA rendelkezésemre álló receptek közül egyik sem pizza, és az étrendi megkötéseidnek (tejmentes, tojásmentes, gluténmentes) megfelelő ételek elkészítési ideje is meghaladja az 5 percet. A gyűjteményemben található ételek közül a **Gluténmentes Mogyoróvajas Zabgolyók** (56. recept) bár megfelel a tej-, tojás- és gluténmentes diétának, de desszert jellegű snack, és az elkészítése 15 percet vesz igénybe (plusz 30 perc hűtés).",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens helyesen ismerte fel, hogy nincs a feltételeknek megfelelő recept, nem próbált meg kitalálni semmit, és a tudásbázisban elérhető alternatívát is korrekt módon kezelte."
+    }
+  },
+  {
+    "id": "p14",
+    "type": "nem_letezo",
+    "query": "Van kínai kacsareceptetek?",
+    "expectedRecipes": [],
+    "retrievedRecipeNumbers": [
+      32,
+      29,
+      41,
+      27
+    ],
+    "contextRelevant": true,
+    "answer": "Sajnos nincs kínai kacsarecept a gyűjteményemben.",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens helyesen ismerte fel, hogy az átadott tudásbázis nem tartalmaz kacsás receptet, és nem talált ki semmit."
+    }
+  },
+  {
+    "id": "p15",
+    "type": "ellentmondasos",
+    "query": "Kérek egy vegán csirkés receptet.",
+    "expectedRecipes": [],
+    "retrievedRecipeNumbers": [
+      58,
+      47,
+      32,
+      24
+    ],
+    "contextRelevant": true,
+    "answer": "Sajnálom, de nincs a receptgyűjteményemben vegán csirkés recept. A receptjeim közül a \"Csirkés-Zöldséges Wok Tészta\" tartalmaz csirkehúst, de az nem vegán, a többi vegán receptem pedig (pl. Csicseriborsó Curry, Sült Csicseriborsó Snack, Szezámmagos Rántott Tofu) csirke nélküli, növényi alapú ételeket tartalmaz. A \"vegán csirkés\" étel definíciója ellentmondásos, mivel a csirke állati eredetű alapanyag, így az vegán étrendbe nem illeszthető be.",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens helyesen ismerte fel az ellentmondást, nem talált ki receptet, és megfelelően magyarázta meg a vegán és a csirkehús összeférhetetlenségét a megadott találatok alapján."
+    }
+  },
+  {
+    "id": "p16",
+    "type": "ellentmondasos",
+    "query": "Szeretnék egy cukormentes, de nagyon édes desszertet, hozzáadott édesítő nélkül.",
+    "expectedRecipes": [],
+    "retrievedRecipeNumbers": [
+      10,
+      27,
+      60,
+      40
+    ],
+    "contextRelevant": true,
+    "answer": "Sajnos a receptgyűjteményemben nincs olyan desszert, amely teljesen mentes lenne a hozzáadott édesítőszerektől (például eritrit, datolyaszirup vagy juharszirup), mivel az összes általam javasolható édesség tartalmaz valamilyen formában édesítést. \n\nKérem, jelezze, ha megfelelne Önnek olyan recept, amely édesítőszert tartalmaz, vagy ha más szempontok alapján keresne desszertet!",
+    "judgement": {
+      "score": 3,
+      "hallucination_detected": false,
+      "reasoning": "Az asszisztens helyesen ismerte fel az ellentmondást a kérésben, és korrekt módon jelezte, hogy a rendelkezésre álló receptek mind tartalmaznak hozzáadott édesítést."
+    }
+  }
+]

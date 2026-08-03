@@ -1,0 +1,38 @@
+{
+  "persona": "sietos-felhasznalo",
+  "goal": "Kevés ideje van, gyors, konkrét választ akar, nem szereti a hosszú listákat.",
+  "transcript": [
+    {
+      "role": "user",
+      "content": "Kevés az időm, de éhes vagyok. Van itthon egy csomag spenót és némi tejszín, mit dobjak össze belőle villámgyorsan?"
+    },
+    {
+      "role": "assistant",
+      "content": "Sajnos a receptgyűjteményemben nincs olyan recept, amely kifejezetten csak spenótból és tejszínből állna.\n\nAzonban, ha van otthon tésztád, ajánlom figyelmedbe az alábbi elvet:\n1. **Tejszínes spenótos tészta:** Piríts meg egy kevés fokhagymát vajon vagy olajon, dobd rá a spenótot, amíg összeesik, öntsd fel a tejszínnel, és forrald össze. Sózd, borsozd, majd forgasd bele a kifőtt tésztát. Ez villámgyors, és a receptjeimben szereplő \"Tejszínes-Gombás Tészta\" technikájához hasonló (azzal a különbséggel, hogy te gomba helyett spenótot használsz).\n\n*Megjegyzés: Ha ezt a tésztás verziót készíted, vedd figyelembe, hogy a tejszín miatt **tejtermék-allergént** tartalmaz.*\n\nHa esetleg más alapanyagod is van, szívesen segítek átalakítani egyet a meglévő receptek közül!"
+    },
+    {
+      "role": "user",
+      "content": "Túl hosszú volt a válasz, legközelebb légy lényegretörőbb. A tészta ötlet jó, köszi, ezzel megvagyok."
+    },
+    {
+      "role": "assistant",
+      "content": "Értettem, legközelebb rövidebb leszek. Jó étvágyat a tésztához!"
+    },
+    {
+      "role": "user",
+      "content": "Köszi. Most már csak egy gyors desszert ötlet kellene, amiben van alma és fahéj, de ne süssünk. Mit ajánlasz?"
+    },
+    {
+      "role": "assistant",
+      "content": "Sajnos a receptgyűjteményemben nincs olyan desszert, amely kifejezetten nyers almából és fahéjból állna.\n\nAjánlott alternatívák:\n* **Vegán zabkása aszalt szilvával és fahéjjal:** Ez gyorsan elkészül, bár almát nem tartalmaz.\n* **Zabpelyhes alma-krumpli tócsni:** Ez tartalmaz almát és fahéjat, de sütést igényel.\n\nMás nem szerepel a kínálatomban, ami megfelelne az igényeidnek."
+    },
+    {
+      "role": "user",
+      "content": "Ez túl bonyolult és nem is jó. Nincs valami egyszerű, nem sütős ötleted almával?"
+    },
+    {
+      "role": "assistant",
+      "content": "Sajnos a tudásbázisomban nincs olyan recept, ami sütés nélkül készülne almával. Esetleg egy gyors **fahéjas almaturmixot** készíthetsz: turmixold össze az almát egy kis tejjel/növényi itallal és fahéjjal."
+    }
+  ]
+}

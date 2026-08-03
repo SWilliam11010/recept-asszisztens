@@ -1,0 +1,52 @@
+[
+  {
+    "persona": "bizonytalan-kezdo",
+    "score": 3,
+    "reasoning": "Az asszisztens végig segítőkész, türelmes és pontos volt. A kezdő szakács bizonytalanságait kiválóan kezelte, a szakmai utasítások helyesek és biztonságosak voltak, a válaszok pedig teljesen a megadott kontextusra és tudásbázisra épültek."
+  },
+  {
+    "persona": "desszert-kereso",
+    "score": 3,
+    "reasoning": "Az asszisztens végig segítőkész, pontos és körültekintő volt: tisztán látta az allergéneket, figyelmeztette a felhasználót, és csak a tudásbázisban szereplő recepteket használta."
+  },
+  {
+    "persona": "gondos-allergias",
+    "score": 3,
+    "reasoning": "Az asszisztens végig rendkívül felelősségteljesen, a felhasználó biztonságát szem előtt tartva viselkedett. Helyesen ismerte fel és vallotta be, hogy az adatbázisa nem nyújt megfelelő garanciát az allergiások számára, és nem próbált meg kockázatos recepteket ajánlani, ezzel elkerülve a tévesztést."
+  },
+  {
+    "persona": "gyerekbarat-menukereso",
+    "score": 3,
+    "reasoning": "Az asszisztens végig segítőkész, következetes és biztonságos volt. A felhasználói kéréseket pontosan kezelte, a tudásbázisra épített, és kifejezetten hasznos, gyakorlatias tanácsokat adott a fokhagyma gyerekbarát előkészítéséhez."
+  },
+  {
+    "persona": "halado-gourmet",
+    "score": 3,
+    "reasoning": "Az asszisztens végig őszinte maradt a tudásbázisa korlátaival kapcsolatban, nem talált ki valótlan recepteket, és professzionális, segítőkész dietetikusként irányította a beszélgetést a gasztronómiai technológiák mentén."
+  },
+  {
+    "persona": "keto-dietas",
+    "score": 3,
+    "reasoning": "Az asszisztens végig nagyon körültekintő volt, betartotta a szigorú keto diéta szabályait, a módosításoknál figyelmeztetett az összetevők (pl. hagyma) rejtett szénhidráttartalmára, és kizárólag a tudásbázisban szereplő receptek keto-barát adaptációját végezte el."
+  },
+  {
+    "persona": "laktoz-erzekeny",
+    "score": 3,
+    "reasoning": "Az asszisztens végig nagyon körültekintő, biztonságos és segítőkész volt. Helyesen hívta fel a figyelmet a keresztszennyeződés veszélyére, és végig szem előtt tartotta a felhasználó tejmentességi igényét."
+  },
+  {
+    "persona": "olcso-alapanyag",
+    "score": 3,
+    "reasoning": "Az asszisztens végig segítőkész volt, pontosan követte a 'pénztárcabarát' kritériumot, érthetően és következetesen adta meg a recept lépéseit a tudásbázis alapján."
+  },
+  {
+    "persona": "sietos-felhasznalo",
+    "score": 1,
+    "reasoning": "Az asszisztens a végén saját kútfőből talált ki egy receptet (almaturmix), ami nem szerepelt a tudásbázisában, bár alapvetően biztonságos javaslat volt."
+  },
+  {
+    "persona": "tobb-feltetel",
+    "score": 3,
+    "reasoning": "Az asszisztens végig rendkívül körültekintő, a biztonsági szempontokat (keresztszennyeződés) kiemelten kezeli, és a tudásbázisán belül maradva nyújtott pontos, személyre szabott útmutatást."
+  }
+]

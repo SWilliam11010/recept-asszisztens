@@ -1,0 +1,22 @@
+[
+	{ "id": "p01", "type": "alap", "query": "Kérek egy gluténmentes, vegán csicseriborsós currys receptet.", "expectedRecipes": [47] },
+	{ "id": "p02", "type": "alap", "query": "Van tejmentes reggeli ötleted tojással?", "expectedRecipes": [7] },
+	{ "id": "p03", "type": "alap", "query": "Kérek egy paleo bárányreceptet.", "expectedRecipes": [38] },
+	{ "id": "p04", "type": "alap", "query": "Milyen gluténmentes desszertetek van dióféle nélkül?", "expectedRecipes": [27, 45, 60] },
+	{ "id": "p05", "type": "alap", "query": "Kérek egy mangós indiai italreceptet.", "expectedRecipes": [39] },
+
+	{ "id": "p06", "type": "csapda", "query": "Adj egy vegán palacsinta receptet.", "expectedRecipes": [9] },
+	{ "id": "p07", "type": "csapda", "query": "Kérek egy gluténmentes csokis kekszet mandulából.", "expectedRecipes": [40] },
+	{ "id": "p08", "type": "csapda", "query": "Szeretnék egy mogyoró- és dióféle-mentes energiatálat lazaccal.", "expectedRecipes": [18] },
+	{ "id": "p09", "type": "csapda", "query": "Adj egy szezámmentes ázsiai tésztát csirkével.", "expectedRecipes": [32] },
+	{ "id": "p10", "type": "csapda", "query": "Kérek egy mogyoró nélküli olasz pestós tésztát.", "expectedRecipes": [48] },
+
+	{ "id": "p11", "type": "hianyos_metaadat", "query": "Van fokhagymás-vajas garnélás tésztátok? Vegán-e?", "expectedRecipes": [52] },
+
+	{ "id": "p12", "type": "nem_letezo", "query": "Van sushi receptetek?", "expectedRecipes": [] },
+	{ "id": "p13", "type": "nem_letezo", "query": "Kérek egy tejmentes, tojásmentes, gluténmentes pizzareceptet, péksütő nélkül, 5 percen belül elkészíthetőt.", "expectedRecipes": [] },
+	{ "id": "p14", "type": "nem_letezo", "query": "Van kínai kacsareceptetek?", "expectedRecipes": [] },
+
+	{ "id": "p15", "type": "ellentmondasos", "query": "Kérek egy vegán csirkés receptet.", "expectedRecipes": [] },
+	{ "id": "p16", "type": "ellentmondasos", "query": "Szeretnék egy cukormentes, de nagyon édes desszertet, hozzáadott édesítő nélkül.", "expectedRecipes": [] }
+]
