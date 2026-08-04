@@ -2,6 +2,7 @@
 
 import { useChat } from '@ai-sdk/react';
 import { useState } from 'react';
+import { DocumentUpload } from '@/components/document-upload';
 
 export default function Chat() {
   const [input, setInput] = useState('');
@@ -18,10 +19,16 @@ export default function Chat() {
 
   return (
     <div className="flex flex-col w-full max-w-2xl py-24 mx-auto stretch">
+      <DocumentUpload />
       <div className="space-y-4">
         {messages.map(m => {
           const textParts = m.parts.filter(p => p.type === 'text');
-          const toolParts = m.parts.filter(p => p.type.startsWith('tool-'));
+          const toolParts = m.parts.filter(p => p.type.startsWith('tool-')) as Array<{
+            type: string;
+            state: string;
+            input: unknown;
+            output?: unknown;
+          }>;
           
           return (
             <div key={m.id} className="whitespace-pre-wrap">

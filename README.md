@@ -122,3 +122,12 @@ eval/                        háromszintű evaluation framework
 scripts/usage-summary.mjs    monitoring összesítő script
 receptek.md                  a recept-korpusz
 ```
+
+##Loom videó linkek
+
+#Programról:
+https://www.loom.com/share/83041a9e746249f084ad97e717267bce
+#Felhasználói felületről:
+https://www.loom.com/share/487e4f53a4d64d8ca3c8f78209c467f4
+#Github link:
+https://github.com/SWilliam11010/recept-asszisztens
